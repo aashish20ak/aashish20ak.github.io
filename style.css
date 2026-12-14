@@ -1,0 +1,318 @@
+
+@import url('https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&display=swap');
+
+/* GLOBAL RESET */
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    scroll-behavior: smooth;
+}
+
+body {
+    background: #080b14;
+    color: #ffffff;
+    font-family: 'Inter', sans-serif;
+}
+
+/* NAVIGATION */
+header {
+    width: 100%;
+    padding: 25px 8%;
+    position: absolute;
+    top: 0;
+    z-index: 10;
+}
+
+.navbar {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+}
+
+.logo {
+    color: white;
+    font-size: 25px;
+    font-weight: 800;
+    text-decoration: none;
+}
+
+.logo span {
+    color: #ff304f;
+}
+
+.nav-links {
+    display: flex;
+    gap: 35px;
+    list-style: none;
+}
+
+.nav-links a {
+    text-decoration: none;
+    color: #b8bdca;
+    transition: 0.3s;
+}
+
+.nav-links a:hover {
+    color: #ff304f;
+}
+
+/* HERO SECTION */
+.hero {
+    min-height: 85vh;
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    padding: 120px 8% 70px;
+    overflow: hidden;
+    background:
+        radial-gradient(circle at 75% 50%, #18213b 0%, transparent 40%),
+        #080b14;
+}
+
+.hero-content {
+    max-width: 600px;
+    z-index: 2;
+    animation: slideIn 1s ease;
+}
+
+.intro {
+    color: #ff304f;
+    letter-spacing: 5px;
+    font-size: 14px;
+    margin-bottom: 20px;
+}
+
+.hero h1 {
+    font-size: clamp(42px, 6vw, 75px);
+    font-weight: 800;
+    line-height: 1.1;
+    margin-bottom: 15px;
+}
+
+.hero h2 {
+    font-size: 30px;
+    color: #ff304f;
+    margin-bottom: 20px;
+}
+
+.hero-content > p:not(.intro) {
+    color: #aab1c2;
+    line-height: 1.8;
+    max-width: 480px;
+}
+
+.hero-button {
+    display: inline-block;
+    margin-top: 30px;
+    padding: 15px 28px;
+    background: #ff304f;
+    color: white;
+    border-radius: 6px;
+    text-decoration: none;
+    font-weight: 700;
+    transition: 0.3s;
+}
+
+.hero-button:hover {
+    background: #d91d3b;
+    transform: translateY(-4px);
+}
+
+/* SUPERHERO CHARACTER */
+.spiderman-container {
+    width: 42%;
+    min-height: 380px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    position: relative;
+    overflow: visible;
+    isolation: isolate;
+}
+
+.spiderman-container::before {
+    content: "";
+    position: absolute;
+    width: 350px;
+    height: 350px;
+    top: 50%;
+    left: 50%;
+    transform: translate(-50%, -50%);
+    background: radial-gradient(
+        circle,
+        rgba(220, 25, 45, 0.28) 0%,
+        rgba(220, 25, 45, 0.10) 45%,
+        transparent 75%
+    );
+    filter: blur(35px);
+    border-radius: 50%;
+    z-index: -1;
+    pointer-events: none;
+}
+
+.hero-character-wrap {
+    width: 100%;
+    max-width: 520px;
+    opacity: 0;
+    transform: translateY(-110vh);
+    animation: heroDrop 1.6s cubic-bezier(0.2, 0.8, 0.2, 1) 0.3s forwards;
+    position: relative;
+    z-index: 2;
+}
+
+.hero-character {
+    display: block;
+    width: 100%;
+    height: auto;
+    object-fit: contain;
+    filter: drop-shadow(0 15px 35px rgba(255, 0, 0, 0.35));
+    animation: heroFloat 4s ease-in-out 2s infinite;
+}
+
+/* OLD PLACEHOLDER STYLE */
+.spiderman-placeholder {
+    width: 320px;
+    height: 420px;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    border: 2px dashed #ff304f;
+    border-radius: 50%;
+    color: #ff304f;
+    font-size: 24px;
+    font-weight: 800;
+    animation: float 4s ease-in-out infinite;
+}
+
+/* GENERAL SECTION SPACING */
+section:not(.hero) {
+    padding: 35px 8%;
+    min-height: auto;
+    margin: 0;
+    scroll-margin-top: 80px;
+}
+
+/* ABOUT SECTION */
+#about {
+    padding-bottom: 15px;
+}
+
+/* SKILLS SECTION */
+#skills {
+    padding-top: 15px;
+}
+
+/* SECTION HEADINGS */
+section:not(.hero) h2 {
+    font-size: 38px;
+    margin-top: 0;
+    margin-bottom: 15px;
+    color: #ff304f;
+}
+
+/* SECTION PARAGRAPHS */
+section:not(.hero) p {
+    color: #aab1c2;
+    line-height: 1.7;
+    margin-top: 0;
+    margin-bottom: 12px;
+}
+
+/* SKILLS CONTAINER */
+.skills-container {
+    margin-top: 15px;
+    gap: 12px;
+}
+
+/* ANIMATIONS */
+@keyframes float {
+    0%, 100% {
+        transform: translateY(0);
+    }
+    50% {
+        transform: translateY(-20px);
+    }
+}
+
+@keyframes slideIn {
+    from {
+        opacity: 0;
+        transform: translateX(-40px);
+    }
+    to {
+        opacity: 1;
+        transform: translateX(0);
+    }
+}
+
+@keyframes heroDrop {
+    0% {
+        opacity: 0;
+        transform: translateY(-110vh);
+    }
+    75% {
+        opacity: 1;
+        transform: translateY(20px);
+    }
+    90% {
+        transform: translateY(-8px);
+    }
+    100% {
+        opacity: 1;
+        transform: translateY(0);
+    }
+}
+
+@keyframes heroFloat {
+    0%, 100% {
+        transform: translateY(0);
+    }
+    50% {
+        transform: translateY(-14px);
+    }
+}
+
+/* RESPONSIVE DESIGN */
+@media (max-width: 800px) {
+    header {
+        padding: 20px 5%;
+    }
+
+    .nav-links {
+        gap: 12px;
+        font-size: 12px;
+    }
+
+    .hero {
+        flex-direction: column;
+        text-align: center;
+        padding: 140px 5% 50px;
+    }
+
+    .hero-content {
+        max-width: 100%;
+    }
+
+    .hero-content > p:not(.intro) {
+        margin: auto;
+    }
+
+    .spiderman-container {
+        width: 100%;
+        min-height: 350px;
+    }
+
+    .hero-character-wrap {
+        max-width: 350px;
+    }
+
+    .spiderman-placeholder {
+        width: 250px;
+        height: 300px;
+    }
+
+    section:not(.hero) {
+        padding: 30px 5%;
+    }
+}
