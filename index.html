@@ -5,161 +5,353 @@
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
 
-    <title>Aashish Kushwaha | Developer Portfolio</title>
+    <meta name="description" content="Aashish Kushwaha - Developer and Technology Enthusiast">
 
-    <meta name="description"
-          content="Official portfolio of Aashish Kushwaha, aspiring developer exploring Python, AI and web development.">
+    <title>Aashish Kushwaha | Developer</title>
+
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&display=swap" rel="stylesheet">
 
     <link rel="stylesheet" href="style.css">
 </head>
 
 <body>
+<div class="spider-web-background"></div>
+<!-- HEADER -->
+<header class="header">
+    <nav class="navbar">
 
-    <!-- Navigation -->
-    <header>
-        <nav class="navbar">
-            <a href="#home" class="logo">AASHISH<span>.</span></a>
+        <a href="#home" class="logo">
+            AASHISH<span class="logo-dot">.</span>
 
-            <ul class="nav-links">
-                <li><a href="#home">Home</a></li>
-                <li><a href="#about">About</a></li>
-                <li><a href="#skills">Skills</a></li>
-                <li><a href="#experience">Experience</a></li>
-                <li><a href="#projects">Projects</a></li>
-                <li><a href="#contact">Contact</a></li>
-            </ul>
-        </nav>
-    </header>
+            <!-- Animated Nepal Flag -->
+            <svg class="nepal-flag" viewBox="0 0 90 95"
+                 xmlns="http://www.w3.org/2000/svg"
+                 role="img" aria-label="Nepal national flag">
 
-    <!-- Hero Section -->
-    <main>
+                <!-- Flag pole -->
+                <line x1="9" y1="4" x2="9" y2="91"
+                      stroke="#64748b" stroke-width="2.5"/>
 
-        <section id="home" class="hero">
+                <!-- Waving fabric -->
+                <g class="flag-cloth">
 
-            <div class="hero-content">
+                    <!-- Nepal flag shape -->
+                    <path d="M10 8 L76 24 L53 44 L10 34 Z
+                             M10 34 L76 56 L53 80 L10 66 Z"
+                          fill="#DC143C"
+                          stroke="#003893"
+                          stroke-width="3"
+                          stroke-linejoin="round"/>
 
-                <p class="intro">HELLO, WORLD! I'M</p>
+                    <!-- Moon symbol -->
+                    <path d="M25 15
+                             C27 25 38 29 46 23
+                             C43 34 30 36 23 27
+                             C19 23 19 18 25 15 Z"
+                          fill="white"/>
 
-                <h1>Aashish<br>Kushwaha<span>.</span></h1>
+                    <!-- Sun symbol -->
+                    <circle cx="28" cy="53" r="8" fill="white"/>
+                    <path d="M28 39 L30 46 L36 42 L34 50
+                             L41 53 L34 56 L36 64
+                             L30 60 L28 68 L25 60
+                             L18 64 L21 56 L14 53
+                             L21 50 L18 42 L25 46 Z"
+                          fill="white"/>
+                </g>
+            </svg>
+        </a>
 
-                <h2>Developer & Technology Enthusiast</h2>
+        <ul class="nav-links" id="navLinks">
+            <li><a href="#home">Home</a></li>
+            <li><a href="#about">About</a></li>
+            <li><a href="#skills">Skills</a></li>
+            <li><a href="#experience">Experience</a></li>
+            <li><a href="#projects">Projects</a></li>
+            <li><a href="#contact">Contact</a></li>
+        </ul>
 
-                <p>
-                    Exploring the world of Python, Artificial Intelligence,
-                    and modern web development. Turning creative ideas
-                    into meaningful digital experiences.
-                </p>
+        <button class="menu-toggle" id="menuToggle"
+                aria-label="Toggle navigation">
+            ☰
+        </button>
 
-                <div class="hero-buttons">
-                    <a href="#projects" class="hero-button">
-                        Explore My Work
-                    </a>
+    </nav>
+</header>
 
-                    <a href="#contact" class="secondary-button">
-                        Contact Me
-                    </a>
-                </div>
 
-            </div>
+<!-- HERO SECTION -->
+<section class="hero" id="home">
 
-            <!-- 3D Character Area -->
-          <div class="spiderman-container">
-    <div class="hero-character-wrap">
-        <img src="images/hero.png"
-             alt="Futuristic superhero"
-             class="hero-character">
-    </div>
-</div>
+    <div class="hero-content">
 
-        </section>
+        <p class="hero-intro">HELLO, I'M</p>
 
-        <!-- About -->
-        <section id="about">
-            <p class="section-label">GET TO KNOW ME</p>
-            <h2>About Me</h2>
+        <h1>
+            Aashish <span>Kushwaha.</span>
+        </h1>
 
-<p>
-    I'm Aashish Kushwaha, an aspiring developer passionate
-    about technology, programming, and artificial intelligence.
-    I enjoy learning new technologies and building practical
-    projects that solve real-world problems.
-</p>
-        </section>
-        <section id="skills">
-            <p class="section-label">WHAT I WORK WITH</p>
-            <h2>My Skills</h2>
+        <h2>Developer & Technology Enthusiast</h2>
 
-            <div class="skills-list">
-                <span>Python</span>
-                <span>C Programming</span>
-                <span>HTML</span>
-                <span>CSS</span>
-                <span>JavaScript</span>
-                <span>Artificial Intelligence</span>
-            </div>
-        </section>
+        <p class="hero-description">
+            Exploring Python, Artificial Intelligence, and modern web development.
+            Passionate about technology, innovation, and building meaningful
+            digital solutions.
+        </p>
 
-        <!-- Experience -->
-        <section id="experience">
-            <p class="section-label">MY JOURNEY</p>
-            <h2>Experience</h2>
+        <div class="hero-buttons">
+            <a href="#projects" class="btn btn-primary">View My Work</a>
+            <a href="#contact" class="btn btn-outline">Contact Me</a>
+        </div>
 
-            <h3>Senior Documentation Officer</h3>
-            <p>Interlace Studies</p>
-            <p>
-                Student documentation, application processing,
-                university communication, and client support.
-            </p>
-        </section>
-
-        <!-- Projects -->
-        <section id="projects">
-            <p class="section-label">WHAT I'VE BEEN BUILDING</p>
-            <h2>Featured Projects</h2>
-
-            <div class="project-card">
-                <h3>AI Virtual Assistant</h3>
-                <p>
-                    Exploring an intelligent personal assistant
-                    using Python and AI technologies.
-                </p>
-            </div>
-
-            <div class="project-card">
-                <h3>Agriculture AI Concept</h3>
-                <p>
-                    Exploring AI-based crop disease detection
-                    and agricultural support tools.
-                </p>
-            </div>
-        </section>
-
-        <!-- Contact -->
-        <section id="contact">
-            <p class="section-label">HAVE A PROJECT IN MIND?</p>
-            <h2>Let's Connect</h2>
-
-            <p>
-                Interested in technology, development,
-                and creative collaborations.
-            </p>
-
+        <div class="social-links">
             <a href="https://github.com/aashish20ak"
-               target="_blank"
-               class="hero-button">
-                Visit My GitHub
-            </a>
-        </section>
+               target="_blank" rel="noopener noreferrer">GitHub ↗</a>
 
-    </main>
+            <a href="mailto:aashishkushwaha27@gmail.com">Email ↗</a>
+        </div>
 
-    <!-- Footer -->
-    <footer>
-        <p>© 2026 Aashish Kushwaha. All rights reserved.</p>
-    </footer>
+    </div>
 
-    <script src="script.js"></script>
+    <div class="hero-image">
+        <img src="images/hero.png"
+             alt="Aashish's superhero portfolio illustration">
+    </div>
+
+</section>
+
+
+<!-- ABOUT -->
+<section class="section about" id="about">
+
+    <div class="section-heading">
+        <p class="section-subtitle">GET TO KNOW ME</p>
+        <h2>About Me</h2>
+    </div>
+
+    <div class="about-content">
+        <p>
+            I am Aashish Kushwaha, a technology enthusiast interested in
+            software development, artificial intelligence, and innovative
+            digital solutions.
+        </p>
+
+        <p>
+            I enjoy learning programming languages, exploring new technologies,
+            and developing practical projects that solve real-world problems.
+            My goal is to continuously improve my technical skills and grow
+            as a developer.
+        </p>
+    </div>
+
+</section>
+
+
+<!-- SKILLS -->
+<section class="section skills" id="skills">
+
+    <div class="section-heading">
+        <p class="section-subtitle">WHAT I WORK WITH</p>
+        <h2>My Skills</h2>
+    </div>
+
+    <div class="skills-grid">
+
+        <div class="skill-card">
+            <h3>Python</h3>
+            <p>Programming and automation</p>
+        </div>
+
+        <div class="skill-card">
+            <h3>C Programming</h3>
+            <p>Programming fundamentals</p>
+        </div>
+
+        <div class="skill-card">
+            <h3>HTML</h3>
+            <p>Web structure</p>
+        </div>
+
+        <div class="skill-card">
+            <h3>CSS</h3>
+            <p>Web design and styling</p>
+        </div>
+
+        <div class="skill-card">
+            <h3>JavaScript</h3>
+            <p>Interactive web development</p>
+        </div>
+
+        <div class="skill-card">
+            <h3>Artificial Intelligence</h3>
+            <p>Exploring AI technologies</p>
+        </div>
+
+    </div>
+
+</section>
+
+
+<!-- EXPERIENCE -->
+<section class="section experience" id="experience">
+
+    <div class="section-heading">
+        <p class="section-subtitle">MY PROFESSIONAL JOURNEY</p>
+        <h2>Experience</h2>
+    </div>
+
+    <div class="experience-card">
+
+        <div class="experience-top">
+            <div>
+                <h3>Senior Documentation Officer</h3>
+                <h4>Interlace Studies</h4>
+            </div>
+
+            <span class="experience-date">December 2025 – Present</span>
+        </div>
+
+        <p>
+            Working in education consultancy and student visa documentation,
+            supporting students throughout their international study
+            application process.
+        </p>
+
+        <ul>
+            <li>Student visa documentation and document verification.</li>
+            <li>Preparation and review of SOPs and financial documents.</li>
+            <li>University applications and admission processing.</li>
+            <li>Communication and correspondence with universities.</li>
+            <li>Application follow-ups and interview preparation.</li>
+        </ul>
+
+    </div>
+
+</section>
+
+
+<!-- PROJECTS -->
+<section class="section projects" id="projects">
+
+    <div class="section-heading">
+        <p class="section-subtitle">WHAT I'M BUILDING</p>
+        <h2>My Projects</h2>
+    </div>
+
+    <div class="projects-grid">
+
+        <div class="project-card">
+            <div class="project-number">01</div>
+            <h3>Jarvis AI Assistant</h3>
+            <p>
+                An experimental personal AI assistant designed to explore
+                voice interaction, automation, and intelligent responses.
+            </p>
+            <span class="project-tech">Python · AI · Automation</span>
+        </div>
+
+        <div class="project-card">
+            <div class="project-number">02</div>
+            <h3>Agriculture AI</h3>
+            <p>
+                An idea for an AI-powered agriculture tool that can help
+                identify crop diseases and provide useful farming guidance.
+            </p>
+            <span class="project-tech">Python · AI · Agriculture</span>
+        </div>
+
+        <div class="project-card">
+            <div class="project-number">03</div>
+            <h3>Personal Portfolio</h3>
+            <p>
+                My personal website showcasing my background, technical
+                interests, professional experience, and projects.
+            </p>
+            <span class="project-tech">HTML · CSS · JavaScript</span>
+        </div>
+
+    </div>
+
+</section>
+
+
+<!-- CONTACT -->
+<section class="section contact" id="contact">
+
+    <div class="section-heading">
+        <p class="section-subtitle">LET'S CONNECT</p>
+        <h2>Get In Touch</h2>
+    </div>
+
+    <p class="contact-description">
+        Have an idea, opportunity, or project in mind?
+        Feel free to get in touch.
+    </p>
+
+    <div class="contact-details">
+
+        <a href="mailto:aashishkushwaha27@gmail.com" class="contact-link">
+            aashishkushwaha27@gmail.com
+        </a>
+
+        <a href="https://github.com/aashish20ak"
+           target="_blank" rel="noopener noreferrer" class="contact-link">
+            GitHub Profile ↗
+        </a>
+
+    </div>
+
+</section>
+
+
+<!-- FOOTER -->
+<footer class="footer">
+
+    <a href="#home" class="logo footer-logo">
+        AASHISH<span class="logo-dot">.</span>
+
+        <!-- Animated Nepal Flag -->
+        <svg class="nepal-flag" viewBox="0 0 90 95"
+             xmlns="http://www.w3.org/2000/svg"
+             role="img" aria-label="Nepal national flag">
+
+            <line x1="9" y1="4" x2="9" y2="91"
+                  stroke="#64748b" stroke-width="2.5"/>
+
+            <g class="flag-cloth">
+                <path d="M10 8 L76 24 L53 44 L10 34 Z
+                         M10 34 L76 56 L53 80 L10 66 Z"
+                      fill="#DC143C"
+                      stroke="#003893"
+                      stroke-width="3"
+                      stroke-linejoin="round"/>
+
+                <path d="M25 15
+                         C27 25 38 29 46 23
+                         C43 34 30 36 23 27
+                         C19 23 19 18 25 15 Z"
+                      fill="white"/>
+
+                <circle cx="28" cy="53" r="8" fill="white"/>
+                <path d="M28 39 L30 46 L36 42 L34 50
+                         L41 53 L34 56 L36 64
+                         L30 60 L28 68 L25 60
+                         L18 64 L21 56 L14 53
+                         L21 50 L18 42 L25 46 Z"
+                      fill="white"/>
+            </g>
+        </svg>
+    </a>
+
+    <p>Designed & Developed by Aashish Kushwaha.</p>
+
+    <p>© <span id="year"></span> Aashish Kushwaha. All rights reserved.</p>
+
+</footer>
+
+<script src="script.js"></script>
 
 </body>
 </html>
-S
